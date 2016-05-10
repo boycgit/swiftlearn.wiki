@@ -4,6 +4,7 @@ Welcome to the swiftlearn wiki!
 
 
 ### 阶段1：初入江湖
+ - 2016.05.10 新增 [用户输入及键盘的隐藏](./dev-basic/keyboard.md)：讲解输入框相关的知识点，同时讲解下如何隐藏键盘；
  - 2016.05.08 新增 [Touch事件及手势的处理](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/touch.md)，移动端touch是整个交互的基础，所以要最先掌握
  - 2016.05.06 新增 [理解storyboard](https://github.com/boycgit/swiftlearn/blob/master/basic/storyboard.md) 教程文章，这篇文章拖了半个多月。。。基础教程文章写起来真是累
  - 2016.04.20 新增 [自适应布局](https://github.com/boycgit/swiftlearn/blob/master/basic/cocoa.md) 教程文章
