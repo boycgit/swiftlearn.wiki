@@ -1,1 +1,12 @@
 Welcome to the swiftlearn wiki!
+
+## 主要提交历史说明
+
+
+### 阶段1：初入江湖
+ - 2016.05.08 新增 [Touch事件及手势的处理](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/touch.md)，移动端touch是整个交互的基础，所以要最先掌握
+ - 2016.05.06 新增 [理解storyboard](https://github.com/boycgit/swiftlearn/blob/master/basic/storyboard.md) 教程文章，这篇文章拖了半个多月。。。基础教程文章写起来真是累
+ - 2016.04.20 新增 [自适应布局](https://github.com/boycgit/swiftlearn/blob/master/basic/cocoa.md) 教程文章
+ - 2016.04.18 新增 [Cocoa框架](https://github.com/boycgit/swiftlearn/blob/master/basic/cocoa.md) 教程文章，初步理解这些框架概念
+ - 2016.04.15 新增 [错误处理](https://github.com/boycgit/swiftlearn/blob/master/basic/error-handle.md) 文章
+ - 2016.04.14 新建此仓库，并写了第一篇文章[hello world](https://github.com/boycgit/swiftlearn/blob/master/hello-world/README.md)：踏出第一步，包含了基本的环境搭建；
