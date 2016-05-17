@@ -4,6 +4,7 @@ Welcome to the swiftlearn wiki!
 
 
 ### 阶段1：初入江湖
+ - 2016.05.17（周二）新增[在视图中添加图片](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/image.md)：示例讲解UIImageView的用法
  - 2016.05.14（周六）新增[Alert窗和Action Sheets](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/alert.md)：涉及到alert弹窗和action Sheets，创建方式很简单
  - 2016.05.10 新增 [用户输入及键盘的隐藏](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/keyboard.md)：讲解输入框相关的知识点，同时讲解下如何隐藏键盘；
  - 2016.05.08 新增 [Touch事件及手势的处理](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/touch.md)，移动端touch是整个交互的基础，所以要最先掌握
