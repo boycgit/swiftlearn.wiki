@@ -4,6 +4,7 @@ Welcome to the swiftlearn wiki!
 
 
 ### 阶段1：初入江湖
+ - 2016.05.24 新增[Table View介绍](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/tableview.md)：table view入门
  - 2016.05.20 新增[通过picker设置数据](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/picker.md)：示例讲解UIImageView的用法
  - 2016.05.17 新增[在视图中添加图片](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/image.md)：示例讲解UIImageView的用法
  - 2016.05.14 新增[Alert窗和Action Sheets](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/alert.md)：涉及到alert弹窗和action Sheets，创建方式很简单
