@@ -4,6 +4,7 @@ Welcome to the swiftlearn wiki!
 
 
 ### 阶段1：初入江湖
+ - 2016.06.07 新增 [Tab Bar介绍](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/tabbar.md)：tab bar基础知识
  - 2016.05.27 新增 [Collection View介绍](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/tableview.md)：collection view入门
  - 2016.05.24 新增 [Table View介绍](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/tableview.md)：table view入门
  - 2016.05.20 新增 [通过picker设置数据](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/picker.md)：示例讲解UIImageView的用法
