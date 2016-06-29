@@ -4,8 +4,9 @@ Welcome to the swiftlearn wiki!
 
 
 ### 阶段1：初入江湖
- - 2016.06.21 新增 [Scroll View](https://github.com/boycgit/swiftlearn/blob/master/basic/selector.md)：学习selector的语法糖
- - 2016.06.20 新增 [什么是Selector](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/scrollview.md)：滚动视图组件教程
+ - 2016.06.29 新增 [Popover层及Modal框](https://github.com/boycgit/swiftlearn/blob/master/basic/selector.md)：Modal层初看和Alert弹窗有点儿类似
+ - 2016.06.21 新增 [Scroll View](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/scrollview.md)：滚动视图组件教程
+ - 2016.06.20 新增 [什么是Selector](https://github.com/boycgit/swiftlearn/blob/master/basic/selector.md)：学习selector的语法糖
  - 2016.06.07 新增 [Tab Bar介绍](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/tabbar.md)：tab bar基础知识
  - 2016.05.27 新增 [Collection View介绍](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/tableview.md)：collection view入门
  - 2016.05.24 新增 [Table View介绍](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/tableview.md)：table view入门
