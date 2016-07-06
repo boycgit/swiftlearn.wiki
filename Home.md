@@ -4,6 +4,7 @@ Welcome to the swiftlearn wiki!
 
 
 ### 阶段1：初入江湖
+ - 2016.07.04 新增 [操作plist文件](https://github.com/boycgit/swiftlearn/blob/master/basic/plist.md)：介绍ios开发中如何读写property list（属性文件）
  - 2016.06.29 新增 [Popover层及Modal框](https://github.com/boycgit/swiftlearn/blob/master/basic/selector.md)：Modal层初看和Alert弹窗有点儿类似
  - 2016.06.21 新增 [Scroll View](https://github.com/boycgit/swiftlearn/blob/master/dev-basic/scrollview.md)：滚动视图组件教程
  - 2016.06.20 新增 [什么是Selector](https://github.com/boycgit/swiftlearn/blob/master/basic/selector.md)：学习selector的语法糖
