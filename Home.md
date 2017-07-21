@@ -4,6 +4,7 @@ Welcome to the swiftlearn wiki!
 
 
 ### 阶段1：初入江湖
+ - 2017.07.21 精简文档，将作品删除，只保留教程文档
  - 2016.09.25 新增[包管理器](https://github.com/boycgit/swiftlearn/blob/master/basic/deps-manager.md)：看我是如何从cocoaPods、Carthage的若干坑中跳出来的；
  - 2016.07.13 新增[应用设置](https://github.com/boycgit/swiftlearn/blob/master/basic/setting.md)：介绍ios开发中读取手机自带的 **设置** 中的应用配置项；
  - 2016.07.04 新增 [操作plist文件](https://github.com/boycgit/swiftlearn/blob/master/basic/plist.md)：介绍ios开发中如何读写property list（属性文件）
